@@ -1,0 +1,5 @@
+sequence,method,reference,symmetricdistance,completeness,largestcomponentratio,componentcount,vertices,triangles
+seq06,Plane Sweep,False,0.3176366431509303,0.22753,0.018713645169392685,1323,255492,402113
+seq06,COLMAP PatchMatch,False,0.49949138178073704,0.22244,0.5011358546882099,227,349747,618477
+seq06,Fine-tuned Monodepth2,False,0.307291094948836,0.41681,0.8957037068675554,394,1012974,1873010
+seq06,Astra sensor,True,0.0,1.0,0.3867714706676264,158,395850,711296

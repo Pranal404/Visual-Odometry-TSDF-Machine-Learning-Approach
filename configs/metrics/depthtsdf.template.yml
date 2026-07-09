@@ -1,0 +1,22 @@
+output-folder: outputs/metrics/depthtsdf
+
+settings:
+  min-depth: 0.3
+  max-depth: 4.0
+
+sequences:
+  - name: sequence01
+    rgb-dir: data/sequence01/rgb
+    astra-depth-dir: data/sequence01/depth
+
+methods:
+  - name: dfvotuneastradepth
+    label: DF-VO tuned plus Astra depth
+    depth-dir: data/sequence01/depth
+    tsdf-file: outputs/sequence01/tsdf/astra.ply
+
+  - name: dfvotunemonodepth2trained
+    label: DF-VO tuned plus Astra-trained Monodepth2 depth
+    depth-dir: outputs/sequence01/monodepth2/depth
+    tsdf-file: outputs/sequence01/tsdf/monodepth2.ply
+

@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Local environments
+.venv/
+venv/
+env/
+.conda/
+
+# Raw data and generated experiment outputs
+data/
+datasets/
+outputs/
+results/
+runs/
+logs/
+workspace/
+
+# Large depth, pose, mesh, video and model files
+*.npz
+*.npy
+*.ply
+*.obj
+*.mp4
+*.mov
+*.webm
+*.avi
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Model folders
+weights/
+models/
+checkpoints/
+pretrained/
+
+# External repositories should be cloned separately
+external/
+thirdparty/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keep lightweight evidence
+!figures/
+!outputs_sample/
+

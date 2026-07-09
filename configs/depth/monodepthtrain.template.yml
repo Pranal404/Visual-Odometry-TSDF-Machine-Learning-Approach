@@ -1,0 +1,17 @@
+data:
+  train_rgb_dir: data/train/rgb
+  train_depth_dir: data/train/depth
+  val_rgb_dir: data/validation/rgb
+  val_depth_dir: data/validation/depth
+
+model:
+  pretrained_dir: external/monodepth2/models/mono_640x192
+  output_dir: outputs/monodepth2/astrafinetuned
+
+training:
+  epochs: 25
+  batch_size: 4
+  learning_rate: 0.00001
+  min_depth: 0.1
+  max_depth: 6.0
+

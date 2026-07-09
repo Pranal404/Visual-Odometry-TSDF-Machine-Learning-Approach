@@ -1,0 +1,11 @@
+input:
+  image_dir: data/sequence01/rgb
+  weights_dir: outputs/monodepth2/astrafinetuned/best
+
+output:
+  depth_dir: outputs/sequence01/monodepth2/depth
+
+depth:
+  min_depth: 0.1
+  max_depth: 6.0
+

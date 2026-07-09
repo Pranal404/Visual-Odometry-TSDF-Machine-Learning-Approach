@@ -1,0 +1,19 @@
+input:
+  left_dir: data/stereo_sequence/left
+  right_dir: data/stereo_sequence/right
+  calibration_file: data/stereo_sequence/calibration.yml
+
+output:
+  disparity_dir: outputs/stereo_sequence/foundationstereo/disparity
+  depth_dir: outputs/stereo_sequence/foundationstereo/depth
+
+stereo:
+  fx: 548.806
+  baseline_m: 0.05625
+  min_depth_m: 0.4
+  max_depth_m: 6.0
+
+foundationstereo:
+  repo_dir: external/FoundationStereo
+  checkpoint: external/FoundationStereo/pretrained/model.pth
+

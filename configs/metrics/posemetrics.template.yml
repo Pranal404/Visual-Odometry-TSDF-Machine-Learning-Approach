@@ -1,0 +1,22 @@
+project-name: ml-visual-odometry
+sequence-name: sequence01
+output-dir: outputs/metrics/pose
+
+paths:
+  image-dir: data/sequence01/rgb
+
+poseadvanced:
+  make-comparison: true
+  make-individual: true
+
+pose-runs:
+  - name: dfvotuneastradepth
+    label: DF-VO tuned plus Astra depth
+    color: green
+    pose-path: outputs/sequence01/dfvotuneastradepth/posesdump.npz
+
+  - name: dfvotunemonodepth2
+    label: DF-VO tuned plus Monodepth2 depth
+    color: black
+    pose-path: outputs/sequence01/dfvotunemonodepth2/posesdump.npz
+

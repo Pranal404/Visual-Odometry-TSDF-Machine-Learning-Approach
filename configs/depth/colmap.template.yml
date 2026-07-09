@@ -1,0 +1,13 @@
+input:
+  rgb_dir: data/sequence01/rgb
+  pose_dump: outputs/sequence01/dfvo/posesdump.npz
+
+output:
+  workspace_dir: outputs/sequence01/colmap/workspace
+  depth_dir: outputs/sequence01/colmap/depth
+
+colmap:
+  executable: colmap
+  geometric_consistency: true
+  align_to_dfvo_scale: true
+

@@ -1,0 +1,4 @@
+id,label,posecount,localtranslationrmsem,localrotationrmsedeg,translationspikecount,rotationspikecount,rawpathlengthm,referencemetricsenabled
+dfvodefault,DF-VO default,242,0.11933230377967803,0.34865576356322625,120,120,18.91220021561457,False
+dfvotunemonodepth2,DF-VO tuned plus Monodepth2 depth,242,0.12599461663982625,2.0039037374716653,1,15,27.668489655883874,False
+dfvotuneastradepth,DF-VO tuned plus Astra depth,242,0.049536767922863295,1.999203310350716,1,0,11.004179198036864,False

@@ -1,0 +1,13 @@
+input:
+  rgb_dir: data/sequence01/rgb
+  pose_dump: outputs/sequence01/dfvo/posesdump.npz
+
+output:
+  depth_dir: outputs/sequence01/planesweep/depth
+
+planesweep:
+  min_depth_m: 0.3
+  max_depth_m: 4.0
+  num_depths: 96
+  resize_to_pose_size: true
+
